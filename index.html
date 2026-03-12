@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thalampoo Restaurant - Authentic South Indian Taste</title>
+    <meta name="description" content="Thalampoo Restaurant is a popular casual dining restaurant in Muthipalayam known for its flavorful South Indian meals and non-vegetarian specialties.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Remix Icons for modern clean icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar hidden-onload" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Thalampoo.</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="ri-menu-3-line"></i>
+            </button>
+        </div>
+        <div class="mobile-menu">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#menu" class="nav-link">Menu</a>
+            <a href="#reviews" class="nav-link">Reviews</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="tel:08925702024" class="btn btn-primary mobile-call-btn"><i class="ri-phone-fill"></i> 089257 02024</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hidden-onload" id="home">
+        <div class="hero-bg">
+            <!-- Background image applied via CSS -->
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <div class="stars">
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+                </div>
+                <span>4.5 Rating (300+ Reviews)</span>
+            </div>
+            <h1 class="stagger-up">Authentic South Indian Flavors You'll Love</h1>
+            <p class="stagger-up delay-1">Delicious biryani, flavorful non-veg meals, and traditional dishes served fresh every day at affordable family dining prices.</p>
+            <div class="hero-btn-group stagger-up delay-2">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="tel:08925702024" class="btn btn-secondary">Call to Order</a>
+            </div>
+            
+            <div class="stats-row stagger-up delay-3">
+                <div class="stat-item">
+                    <i class="ri-user-smile-fill"></i>
+                    <span>300+ Happy Customers</span>
+                </div>
+                <div class="stat-item">
+                    <i class="ri-group-fill"></i>
+                    <span>Affordable Family Dining</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding reveal" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="Thalampoo Restaurant Interior" loading="lazy">
+                        <div class="experience-badge">
+                            <span class="badge-text">100% Authentic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h4 class="section-subtitle">Welcome to Thalampoo Restaurant</h4>
+                    <h2 class="section-title">A Taste of Tradition in Every Bite</h2>
+                    <p>Thalampoo Restaurant is a beloved local dining spot known for authentic South Indian flavors and delicious non-vegetarian dishes. Our chefs prepare every meal using fresh ingredients and traditional recipes to bring you the true taste of Tamil cuisine.</p>
+                    <p>Whether you're craving a satisfying non-veg meal, flavorful biryani, or spicy mutton sukka, we serve food that keeps our customers coming back.</p>
+                    
+                    <div class="feature-badges">
+                        <div class="feature-item">
+                            <i class="ri-plant-fill"></i>
+                            <span>Fresh Ingredients</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="ri-restaurant-fill"></i>
+                            <span>Authentic Taste</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="ri-sparkling-fill"></i>
+                            <span>Hygienic Kitchen</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="ri-group-line"></i>
+                            <span>Family Friendly</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section-padding bg-light reveal" id="menu">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">Our Specialties</h4>
+                <h2 class="section-title">Discover Our Popular Menu Items</h2>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75bf2215?auto=format&fit=crop&w=1000&q=80" alt="Chicken Biryani" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Biryani</h3>
+                        <p>Aromatic basmati rice cooked with tender chicken and traditional spices.</p>
+                        <div class="menu-bottom">
+                            <span class="price">₹200 - ₹400</span>
+                            <a href="tel:08925702024" class="btn-text">Order Now <i class="ri-arrow-right-s-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Menu Item 2 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=1000&q=80" alt="Mutton Sukka" loading="lazy">
+                        <div class="popular-tag">Customer Favorite</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Mutton Sukka</h3>
+                        <p>Rich, spicy dry mutton dish loved by our regular customers.</p>
+                        <div class="menu-bottom">
+                            <span class="price">₹200 - ₹400</span>
+                            <a href="tel:08925702024" class="btn-text">Order Now <i class="ri-arrow-right-s-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=1000&q=80" alt="Non-Veg Meals" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Non-Veg Meals</h3>
+                        <p>Complete South Indian meal with multiple delicious sides and curries.</p>
+                        <div class="menu-bottom">
+                            <span class="price">₹200 - ₹400</span>
+                            <a href="tel:08925702024" class="btn-text">Order Now <i class="ri-arrow-right-s-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=80" alt="Mushroom Gravy" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Mushroom Gravy</h3>
+                        <p>Flavorful vegetarian curry perfect with hot rice or parotta.</p>
+                        <div class="menu-bottom">
+                            <span class="price">₹200 - ₹400</span>
+                            <a href="tel:08925702024" class="btn-text">Order Now <i class="ri-arrow-right-s-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn">
+                <a href="#menu" class="btn btn-outline">Explore Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section-padding reveal">
+        <div class="container">
+            <div class="section-header center mb-5">
+                <h4 class="section-subtitle">Why Choose Us</h4>
+                <h2 class="section-title">Serving Happiness Daily</h2>
+            </div>
+            
+            <div class="icons-grid">
+                <div class="icon-box">
+                    <div class="icon-circle"><i class="ri-fire-fill"></i></div>
+                    <h5>Authentic Recipes</h5>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle"><i class="ri-drop-fill"></i></div>
+                    <h5>Clean Kitchen</h5>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle"><i class="ri-service-fill"></i></div>
+                    <h5>Friendly Staff</h5>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle"><i class="ri-wallet-3-fill"></i></div>
+                    <h5>Affordable Prices</h5>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle"><i class="ri-home-heart-fill"></i></div>
+                    <h5>Perfect for Families</h5>
+                </div>
+                <div class="icon-box">
+                    <div class="icon-circle"><i class="ri-timer-flash-fill"></i></div>
+                    <h5>Quick Service</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services bg-light section-padding reveal">
+        <div class="container">
+            <div class="section-header center mb-5">
+                <h4 class="section-subtitle">Our Services</h4>
+                <h2 class="section-title">How Do You Want to Dine?</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="ri-store-2-fill"></i>
+                    <h3>Dine-In Experience</h3>
+                    <p>Enjoy delicious meals with your family in a comfortable, warmly lit environment.</p>
+                </div>
+                <div class="service-card">
+                    <i class="ri-car-fill"></i>
+                    <h3>Drive-Through</h3>
+                    <p>Quick and convenient pickup for customers on the go. Great for travelers.</p>
+                </div>
+                <div class="service-card">
+                    <i class="ri-riding-fill"></i>
+                    <h3>No-Contact Delivery</h3>
+                    <p>Safe, hot, and secure delivery option for your favorite authentic meals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section-padding reveal" id="reviews">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">Testimonials</h4>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            
+            <div class="review-slider">
+                <div class="review-track">
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        </div>
+                        <p class="review-text">"Non-veg meals are super tasty. Mutton sukka is excellent. Best spot in the area for a robust meal."</p>
+                        <h5 class="reviewer-name">- Local Guide</h5>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        </div>
+                        <p class="review-text">"Clean place and good service. Food quality is very good and the vibe is perfect for a weekend family dinner."</p>
+                        <h5 class="reviewer-name">- Verified Customer</h5>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        </div>
+                        <p class="review-text">"Affordable price and delicious biryani! Will definitely come back every time I pass through town."</p>
+                        <h5 class="reviewer-name">- Frequent Traveler</h5>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn"><i class="ri-arrow-left-s-line"></i></button>
+                    <button class="slider-btn next-btn"><i class="ri-arrow-right-s-line"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="contact section-padding reveal" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.353347076935!2d76.883909!3d11.011985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAwJzQzLjIiTiA3NsKwNTMnMDIuMSJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="contact-info">
+                    <h4 class="section-subtitle">Visit Us</h4>
+                    <h2 class="section-title">Location & Contact</h2>
+                    
+                    <div class="contact-card">
+                        <div class="c-icon"><i class="ri-map-pin-fill"></i></div>
+                        <div>
+                            <h5>Thalampoo Restaurant</h5>
+                            <p>XRVQ+W24, Muthipalayam,<br>Tamil Nadu 641109</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="c-icon"><i class="ri-phone-fill"></i></div>
+                        <div>
+                            <h5>Phone Number</h5>
+                            <a href="tel:08925702024">089257 02024</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="c-icon"><i class="ri-time-fill"></i></div>
+                        <div>
+                            <h5>Open Daily</h5>
+                            <p>Morning – 11 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-actions mt-4">
+                        <a href="tel:08925702024" class="btn btn-primary w-full text-center">Call Now</a>
+                        <a href="https://maps.google.com/?q=Thalampoo+Restaurant+Muthipalayam" target="_blank" class="btn btn-outline w-full text-center">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta section-padding text-center">
+        <div class="cta-overlay"></div>
+        <div class="container relative z-10">
+            <h2 class="text-white mb-2">Hungry? Visit Thalampoo Restaurant Today</h2>
+            <p class="text-white opacity-90 text-lg mb-4">Experience authentic South Indian taste loved by hundreds of customers.</p>
+            <div class="hero-btn-group justify-center">
+                <a href="tel:08925702024" class="btn btn-primary">Call to Order</a>
+                <a href="#menu" class="btn btn-outline-white">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">Thalampoo.</a>
+                <p class="mt-2">Authentic South Indian non-veg food served fresh at affordable prices in a clean and welcoming family restaurant.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-links">
+                    <li><i class="ri-phone-line"></i> 089257 02024</li>
+                    <li><i class="ri-map-pin-line"></i> XRVQ+W24, Muthipalayam</li>
+                    <li><i class="ri-time-line"></i> Morning – 11 PM Daily</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container center">
+                <p>&copy; 2026 Thalampoo Restaurant – All Rights Reserved</p>
+                <p class="small text-muted mt-1">Women-owned business</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918925702024" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Floating Call Button Mobile -->
+    <a href="tel:08925702024" class="floating-call d-desktop-none" aria-label="Call Now">
+        <i class="ri-phone-fill"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
